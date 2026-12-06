@@ -4,8 +4,8 @@ class ContaAzulCli < Formula
   # Sem linha `version`: o Homebrew a extrai do `/vX.Y.Z/` da própria URL, e
   # `brew audit --strict` recusa a duplicata. É também por isso que o job
   # `homebrew` do release.yml reescreve só `url` e `sha256`.
-  url "https://github.com/heitoralthmann/conta-azul-cli/releases/download/v0.20.0/conta-azul-cli.phar"
-  sha256 "c49c106dddd6830a333e8ce481ffd0521d8f6cdda9e92c07e7f5ca3001feeb03"
+  url "https://github.com/heitoralthmann/conta-azul-cli/releases/download/v0.20.1/conta-azul-cli.phar"
+  sha256 "552b9297a8f74b68ccddc69d8865707f8dca3587bef75cfdc6e22a0da58e8fcc"
   license "Apache-2.0"
 
   livecheck do
